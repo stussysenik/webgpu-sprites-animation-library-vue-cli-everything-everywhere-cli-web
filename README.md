@@ -2,9 +2,15 @@
 
 WebGPU sprite animation workspace with three layers sharing the same configuration model:
 
-- A reusable controller and sprite generator in [`src/core`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/src/core)
-- A WebGPU preview renderer for the Vue app in [`src/render/webgpuSpriteRenderer.ts`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/src/render/webgpuSpriteRenderer.ts)
-- A small CLI for scripted preset export in [`cli/sprites.ts`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/cli/sprites.ts)
+- A reusable controller and sprite generator in [`src/core`](./src/core)
+- A WebGPU preview renderer for the Vue app in [`src/render/webgpuSpriteRenderer.ts`](./src/render/webgpuSpriteRenderer.ts)
+- A small CLI for scripted preset export in [`cli/sprites.ts`](./cli/sprites.ts)
+
+## Project Preview
+
+![Sprite Atelier UI](./docs/sprite-atelier-ui.png)
+
+The screenshot shows the control surface, preset browser, export panel, and preview stage. The live particle field appears when the app runs in a browser with WebGPU support.
 
 ## Install
 
@@ -69,4 +75,4 @@ npm run cli -- export --preset electric-tide --palette-0 '#FFF7BD' --out ./prese
 - WebGPU support is required for the live preview. The UI still loads if WebGPU is unavailable and shows the initialization error.
 - GUI edits and CLI exports use the same config sanitizer and sprite generation code, so both surfaces stay in sync.
 - `.gitignore` excludes `node_modules` and `dist`, so the published repo stays clean.
-- Root launchers are included for both Unix shells and Windows batch usage: [`build.sh`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/build.sh), [`build.bat`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/build.bat), [`dev.sh`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/dev.sh), and [`dev.bat`](/Users/s3nik/Desktop/webgpu-sprites-animation-library-vue-cli-everything-everywhere-cli-web/dev.bat).
+- Root launchers are included for both Unix shells and Windows batch usage: [`build.sh`](./build.sh), [`build.bat`](./build.bat), [`dev.sh`](./dev.sh), and [`dev.bat`](./dev.bat).
