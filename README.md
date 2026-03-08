@@ -1,5 +1,7 @@
 # Sprite Atelier
 
+- note: this attempt didn't turn out that well, LLM left many things unfinished but you could give it like 30% I'd say
+
 WebGPU sprite animation workspace with three layers sharing the same configuration model:
 
 - A reusable controller and sprite generator in [`src/core`](./src/core)
